@@ -10,13 +10,20 @@ Bạn được bàn bạc, thảo luận với chúng tôi để có được ch
 Chúng tôi có thể làm đồ án CNTT nào? 
 Lập trình ứng dụng trên Winform: Lập trình C#, VB.Net, lập trình Java.
 Lập trình Web:
+
 Java: J2EE, JSP – Servlet. Kết nối cơ sở dữ liệu My SQL, SQL Server.
+
 Lập trình web Asp.net, kết nối cơ sở dữ liệu SQL Server.
-Lập trình JavaScript, HTML, CSS,
+Lập trình JavaScript, HTML, CSS,...
+
 Lập trình PHP, kết nối cơ sỡ dữ liệu My SQL.
+
 Lập trình ứng dụng với CSDL Oracle.
+
 Lập trình trang web bán hàng online, trang web thương mại điện tử
+
 Tìm hiểu về các mã nguồn mở: Joomla, WordPress,…
+
 Làm các yêu cầu khác như: các bài tìm hiểu seminar,…
 
-http://luanvandoan.com/nhan-lam-do-an-cntt-do-an-mon-hoc-cntt/
+Xem thêm tại đây: http://luanvandoan.com/nhan-lam-do-an-cntt-do-an-mon-hoc-cntt/
